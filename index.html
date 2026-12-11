@@ -320,6 +320,19 @@ header.scrolled{background:rgba(8,8,10,.62);box-shadow:0 8px 30px -14px rgba(0,0
   *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.08s!important}
   html{scroll-behavior:auto}
 }
+
+/* seção scanner */
+.scanner-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.scanner-media{position:relative;min-width:0;padding-bottom:10px}
+.scanner-media .main{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:24px;border:1px solid var(--line);box-shadow:0 36px 84px -34px rgba(0,0,0,.92),0 0 0 1px rgba(246,178,27,.1)}
+.scanner-media .mini{position:absolute;right:-10px;bottom:-22px;width:46%;aspect-ratio:3/2;object-fit:cover;border-radius:18px;border:4px solid var(--bg);box-shadow:0 26px 52px -22px rgba(0,0,0,.95)}
+.scanner-media .pin{position:absolute;left:16px;top:16px;z-index:3;display:inline-flex;align-items:center;gap:8px;background:rgba(10,10,12,.6);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:40px;padding:8px 15px;font-family:'Oswald',sans-serif;font-weight:600;font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--amarelo)}
+.scanner-text h2{margin:16px 0 14px}
+.scanner-list{list-style:none;margin:24px 0 32px;display:grid;gap:15px}
+.scanner-list li{display:flex;gap:13px;align-items:flex-start;color:#d7d7de;font-size:1rem}
+.scanner-list .ck{flex-shrink:0;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-size:.9rem;font-weight:800;background:linear-gradient(135deg,var(--amarelo),var(--amarelo-esc));color:#241800;box-shadow:0 6px 16px rgba(246,178,27,.3)}
+.scanner-list li b{color:#fff}
+@media(max-width:860px){.scanner-grid{grid-template-columns:1fr;gap:60px}.scanner-media .mini{width:42%;right:0;bottom:-18px}}
 </style>
 </head>
 <body>
@@ -336,6 +349,7 @@ header.scrolled{background:rgba(8,8,10,.62);box-shadow:0 8px 30px -14px rgba(0,0
     <nav class="nav-links" id="menu">
       <a href="#diferenciais" onclick="cm()">Diferenciais</a>
       <a href="#produtos" onclick="cm()">Produtos</a>
+      <a href="#scanner" onclick="cm()">Scanner</a>
       <a href="#estoque" onclick="cm()">Estoque</a>
       <a href="#faq" onclick="cm()">Dúvidas</a>
       <a href="#contato" onclick="cm()">Contato</a>
@@ -442,6 +456,31 @@ header.scrolled{background:rgba(8,8,10,.62);box-shadow:0 8px 30px -14px rgba(0,0
           <div><h3>Melhor preço na <span class="y">base de troca</span></h3><p>Traga sua bateria velha e pague menos na nova. Consulte o valor agora, sem compromisso.</p></div>
         </div>
         <a href="https://wa.me/5534999434485?text=Ol%C3%A1!%20Quero%20o%20pre%C3%A7o%20da%20bateria%20na%20base%20de%20troca." class="btn btn-zap">💬 Ver meu preço</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCANNER -->
+<section id="scanner">
+  <div class="wrap">
+    <div class="scanner-grid">
+      <div class="scanner-media rv">
+        <span class="pin">🔍 Scanner profissional</span>
+        <img class="main" src="/scanner-1.jpg" alt="Teste de bateria com scanner ThinkCar no Mercadão das Baterias">
+        <img class="mini" src="/scanner-2.jpg" alt="Equipamento profissional de teste de bateria ikro">
+      </div>
+      <div class="scanner-text rv">
+        <span class="eyebrow">Diagnóstico</span>
+        <h2>Teste da bateria com <span class="y">scanner profissional</span></h2>
+        <p class="lead">Antes de trocar, a gente testa. Com scanner profissional, medimos a saúde real da sua bateria e do sistema de carga na hora — você não troca bateria boa à toa, nem fica na mão com bateria ruim.</p>
+        <ul class="scanner-list">
+          <li><span class="ck">✓</span><div><b>Teste em minutos</b> — avaliação precisa da carga e da saúde da bateria.</div></li>
+          <li><span class="ck">✓</span><div><b>Checagem do alternador</b> e do sistema de carga do veículo.</div></li>
+          <li><span class="ck">✓</span><div><b>Laudo na hora</b> — diagnóstico claro, sem enrolação.</div></li>
+          <li><span class="ck">✓</span><div><b>Equipamento profissional</b> — tecnologia de verdade, não no chute.</div></li>
+        </ul>
+        <a href="https://wa.me/5534999434485?text=Ol%C3%A1!%20Quero%20testar%20minha%20bateria%20com%20o%20scanner." class="btn btn-zap">💬 Quero testar minha bateria</a>
       </div>
     </div>
   </div>
